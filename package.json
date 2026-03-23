@@ -1,0 +1,37 @@
+{
+  "name": "anima",
+  "version": "0.1.0",
+  "description": "AI 人格运行时 - 一个活着的进程，拥有情绪、记忆、关系和内心世界",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "anima": "./dist/cli/index.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "dev": "tsx watch src/cli/index.ts start",
+    "build": "tsc",
+    "start": "node dist/cli/index.js start",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src/",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "better-sqlite3": "^11.9.1",
+    "nanoid": "^5.1.5",
+    "openai": "^4.97.0",
+    "zod": "^3.25.11"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.15.18",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.1"
+  }
+}
